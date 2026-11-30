@@ -54,15 +54,15 @@ kinds:
     preamble: with agents and a goal
   research:
     codex:
-      model: gpt-6.2-sol
-      reasoning: xhigh
+      model: gpt-6.2-astra
+      reasoning: high
     claude:
       model: eu.anthropic.claude-opus-5-5
       effort: xhigh
     preamble: "-"
   review-pr:
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.2-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-sonnet-5-5

@@ -10,6 +10,10 @@ Explicit kind entries take precedence. A kind with a matching directory in
 own launcher configuration. Kinds with `preamble: "-"` send the prompt directly
 and reject scope and confidence flags.
 
+Codex uses GPT-6.2 Astra at `high` for `review-pr` and `research` to support
+subtle regression checks and research across multiple sources. Routine coding
+and implementation use GPT-6.2 Sol at `high` to keep usage lower.
+
 `afctl ai skills` and `afctl ai help <kind>` read display metadata from the
 vendored shared skills. Session launches run in the caller's working directory,
 where the selected skill must already be available to the provider.
