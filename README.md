@@ -71,8 +71,9 @@ follow Homebrew's plugin directory instructions for
 [Buildx](https://formulae.brew.sh/formula/docker-buildx) or
 [Compose](https://formulae.brew.sh/formula/docker-compose).
 
-It also includes `doctl`, `helm`, and `kubescape` for the Kubernetes operator
-workflows in `infraops`.
+The Brewfile also includes tools for Pulumi and Kubernetes operator workflows
+in `infraops`, DuckDB for local `einblick` development, and GoReleaser for
+checking release configuration locally with `goreleaser check`.
 
 For the GNU `sed` and `sort` behavior used by `update-ci` and
 `update-docker-dep`, put Homebrew's GNU tool directories before the system
