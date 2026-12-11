@@ -37,12 +37,13 @@ brew 'zsh'
 brew 'coreutils'
 brew 'gnu-sed'
 
-# Tools used by the documented validation and reporting targets.
+# Tools for validation and reporting.
 brew 'codecov-cli'
 brew 'go-size-analyzer'
 brew 'golangci-lint'
 brew 'graphviz'
 brew 'hadolint'
+brew 'oxlint'
 brew 'scc'
 brew 'shellcheck'
 brew 'trivy'
