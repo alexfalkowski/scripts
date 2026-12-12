@@ -10,7 +10,7 @@ Explicit kind entries take precedence. A kind with a matching directory in
 own launcher configuration. Kinds with `preamble: "-"` send the prompt directly
 and reject scope and confidence flags.
 
-Codex uses GPT-6.2 Astra at `high` for `review-pr` and `research` to support
+Codex uses GPT-6.3 Astra at `high` for `review-pr` and `research` to support
 subtle regression checks and research across multiple sources. Routine coding
 and implementation use GPT-6.2 Sol at `high` to keep usage lower.
 
