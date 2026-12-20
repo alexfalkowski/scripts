@@ -10,9 +10,13 @@ Explicit kind entries take precedence. A kind with a matching directory in
 own launcher configuration. Kinds with `preamble: "-"` send the prompt directly
 and reject scope and confidence flags.
 
-Codex uses GPT-6.3 Astra at `high` for `review-pr` and `research` to support
-subtle regression checks and research across multiple sources. Routine coding
-and implementation use GPT-6.2 Sol at `high` to keep usage lower.
+Codex uses GPT-6.3 Astra at `high` for `code`, `*-find`, and `doc-gaps-audit`
+because these tasks often require deciding what to change. `review-pr` and
+`research` use Astra at `xhigh` to trace subtle regressions and compare sources.
+
+`*-implement` and `doc-gaps-fix` use GPT-6.2 Sol at `high` to limit usage.
+Unlisted skills keep the same Sol default independently of the find profile.
+`question` and `repo-health` use Sol at `medium`.
 
 `afctl ai skills` and `afctl ai help <kind>` read display metadata from the
 vendored shared skills. Session launches run in the caller's working directory,
