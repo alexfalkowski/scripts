@@ -10,7 +10,7 @@
 profiles:
   code: &code
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.3-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-sonnet-5-5
@@ -18,7 +18,7 @@ profiles:
     preamble: "-"
   find: &find
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.3-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-opus-5-5
@@ -55,7 +55,7 @@ kinds:
   research:
     codex:
       model: gpt-6.3-astra
-      reasoning: high
+      reasoning: xhigh
     claude:
       model: eu.anthropic.claude-opus-5-5
       effort: xhigh
@@ -63,7 +63,7 @@ kinds:
   review-pr:
     codex:
       model: gpt-6.3-astra
-      reasoning: high
+      reasoning: xhigh
     claude:
       model: eu.anthropic.claude-sonnet-5-5
       effort: high
@@ -78,4 +78,11 @@ kinds:
     preamble: "-"
   test-gaps-find: *find
   test-gaps-implement: *implement
-  default: *find
+  default:
+    codex:
+      model: gpt-6.2-sol
+      reasoning: high
+    claude:
+      model: eu.anthropic.claude-opus-5-5
+      effort: high
+    preamble: with agents and a goal

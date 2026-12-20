@@ -501,7 +501,7 @@ implement entries under `kinds` look like this:
 kinds:
   test-gaps-find:
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.3-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-opus-5-5
