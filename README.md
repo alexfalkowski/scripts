@@ -493,9 +493,8 @@ afctl ai claude version
 ```
 
 The model, reasoning level, and prompt preamble are configured in
-[`config/ai.yml`](config/ai.yml), read with `yq`. Find/audit and
-implement/fix skills have separate model profiles. The current find and
-implement entries under `kinds` look like this:
+[`config/ai.yml`](config/ai.yml), read with `yq`. All Codex sessions use
+GPT-6.3 Astra. Both finding and implementing test gaps use `high` reasoning.
 
 ```yaml
 kinds:
@@ -509,7 +508,7 @@ kinds:
     preamble: with agents and a goal
   test-gaps-implement:
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.3-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-sonnet-5-5
