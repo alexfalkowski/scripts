@@ -1,6 +1,6 @@
 # Read by `afctl ai`. Each kind configures the Codex and Claude model/reasoning
-# level plus its prompt preamble. Find/audit and implement/fix skills use
-# separate profiles so their model choices remain explicit.
+# level plus its prompt preamble. Find/audit and implement skills use
+# separate profiles. Documentation fixes have their own settings.
 #
 # Use "-" as a kind's preamble when it should not invoke a provider skill.
 #
@@ -26,7 +26,7 @@ profiles:
     preamble: with agents and a goal
   implement: &implement
     codex:
-      model: gpt-6.2-sol
+      model: gpt-6.3-astra
       reasoning: high
     claude:
       model: eu.anthropic.claude-sonnet-5-5
@@ -37,7 +37,14 @@ kinds:
   code-issues-find: *find
   code-issues-implement: *implement
   doc-gaps-audit: *find
-  doc-gaps-fix: *implement
+  doc-gaps-fix:
+    codex:
+      model: gpt-6.3-astra
+      reasoning: medium
+    claude:
+      model: eu.anthropic.claude-sonnet-5-5
+      effort: high
+    preamble: with agents and a goal
   feature-gaps-find: *find
   feature-gaps-implement: *implement
   project-gaps-find: *find
@@ -46,8 +53,8 @@ kinds:
   reliability-gaps-implement: *implement
   repo-health:
     codex:
-      model: gpt-6.2-sol
-      reasoning: medium
+      model: gpt-6.3-astra
+      reasoning: low
     claude:
       model: eu.anthropic.claude-sonnet-5-5
       effort: medium
@@ -70,8 +77,8 @@ kinds:
     preamble: with agents and a goal
   question:
     codex:
-      model: gpt-6.2-sol
-      reasoning: medium
+      model: gpt-6.3-astra
+      reasoning: low
     claude:
       model: eu.anthropic.claude-sonnet-5-5
       effort: medium
@@ -80,8 +87,8 @@ kinds:
   test-gaps-implement: *implement
   default:
     codex:
-      model: gpt-6.2-sol
-      reasoning: high
+      model: gpt-6.3-astra
+      reasoning: medium
     claude:
       model: eu.anthropic.claude-opus-5-5
       effort: high
