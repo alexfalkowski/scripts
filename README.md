@@ -54,8 +54,15 @@ Commands:
 
 ## ✅ Prerequisites
 
-On macOS or Linux with [Homebrew](https://brew.sh/), install the managed
-command-line prerequisites and pinned Go developer tools:
+On macOS or Linux with [Homebrew](https://brew.sh/), put Ruby 4.0 first on
+`PATH` so `afctl deps` uses its `gem` to install Bundler. Add this line to
+your shell configuration (for example, `~/.zshrc`) and open a new terminal.
+
+```bash
+export PATH="$(brew --prefix)/opt/ruby@4.0/bin:$PATH"
+```
+
+Then install the managed command-line prerequisites and pinned Go developer tools.
 
 ```bash
 ./afctl deps
@@ -623,8 +630,8 @@ Behavior:
 
 ### 🛠️ `afctl deps`
 
-Before running: install Homebrew and make `brew` available on `PATH`. This
-command needs network access and installs the packages listed in this
+Install Homebrew and set up [Ruby 4.0 on `PATH`](#-prerequisites) first.
+This command needs network access and installs the packages listed in this
 checkout's `Brewfile`, including Ruby, Go, and the optional AI CLIs.
 
 Install the Brewfile prerequisites, Bundler, and pinned Go tools:
