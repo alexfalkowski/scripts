@@ -21,6 +21,8 @@ brew 'glow'
 brew 'go'
 brew 'goreleaser'
 brew 'helm'
+# Provides htpasswd.
+brew 'httpd'
 brew 'jq'
 brew 'kube-score'
 brew 'kubernetes-cli'
