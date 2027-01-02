@@ -2,53 +2,67 @@
 
 # Install with: brew bundle --file=Brewfile
 
-# Base requirements.
+# Shells and core tools.
 brew 'bash'
-brew 'git'
-brew 'make'
-
-# Command-specific requirements.
-brew 'buf'
 brew 'curl'
-brew 'docker'
-brew 'docker-buildx'
-brew 'docker-compose'
-brew 'doctl'
-brew 'duckdb'
 brew 'gh'
-brew 'ghz'
+brew 'git'
 brew 'glow'
-brew 'go'
-brew 'goreleaser'
-brew 'helm'
-# Provides htpasswd.
-brew 'httpd'
-brew 'jq'
-brew 'kube-score'
-brew 'kubernetes-cli'
-brew 'kubescape'
-brew 'mkcert'
-brew 'pulumi'
+brew 'make'
 brew 'ripgrep'
-brew 'ruby@4.0'
-brew 'vegeta'
-brew 'yq'
 brew 'zsh'
 
 # GNU-compatible tools required by update-ci and update-docker-dep.
 brew 'coreutils'
 brew 'gnu-sed'
 
-# Tools for validation and reporting.
-brew 'codecov-cli'
-brew 'go-size-analyzer'
+# Languages, builds, and releases.
+brew 'buf'
+brew 'go'
+brew 'goreleaser'
+brew 'ruby@4.0'
+
+# Data processing.
+brew 'duckdb'
+brew 'jq'
+brew 'yq'
+
+# Docker CLI and plugins.
+brew 'docker'
+brew 'docker-buildx'
+brew 'docker-compose'
+
+# Cloud infrastructure.
+brew 'doctl'
+brew 'pulumi'
+
+# Kubernetes.
+brew 'helm'
+brew 'helmfile'
+brew 'kube-score'
+brew 'kubernetes-cli'
+brew 'kubescape'
+
+# HTTP authentication and local certificates.
+brew 'httpd' # Provides htpasswd.
+brew 'mkcert'
+
+# Load testing.
+brew 'ghz'
+brew 'vegeta'
+
+# Linting and security.
 brew 'golangci-lint'
-brew 'graphviz'
 brew 'hadolint'
 brew 'oxlint'
-brew 'scc'
 brew 'shellcheck'
 brew 'trivy'
+
+# Coverage, analysis, and reporting.
+brew 'codecov-cli'
+brew 'go-size-analyzer'
+brew 'graphviz'
+brew 'scc'
 
 # Optional AI provider CLIs used by afctl ai.
 cask 'claude-code@latest'
